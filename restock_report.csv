@@ -1,0 +1,8 @@
+sku,name,quantity,threshold,priority,suggested_order
+SKU-4456,Cardboard Boxes (L),9,50,CRITICAL,66
+SKU-1201,Packing Tape (Clear),15,40,LOW,45
+SKU-3308,Shipping Labels,0,25,CRITICAL,37
+SKU-7721,Foam Peanuts (Bag),8,30,LOW,37
+SKU-1145,Stretch Film,22,50,LOW,53
+SKU-6680,Marker Pens (Black),3,20,CRITICAL,27
+SKU-4410,Box Cutter Blades,0,15,CRITICAL,22

@@ -1,0 +1,11 @@
+sku,item_name,quantity,reorder_threshold
+SKU-4456,Cardboard Boxes (L),9,50
+SKU-5502,Bubble Wrap Roll,130,100
+SKU-1201,Packing Tape (Clear),15,40
+SKU-3308,Shipping Labels,0,25
+SKU-7721,Foam Peanuts (Bag),8,30
+SKU-9012,Corrugated Sheets,75,60
+SKU-1145,Stretch Film,22,50
+SKU-6680,Marker Pens (Black),3,20
+SKU-2290,Plastic Mailers,110,80
+SKU-4410,Box Cutter Blades,,15
